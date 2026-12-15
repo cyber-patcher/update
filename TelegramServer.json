@@ -1,6 +1,9 @@
 {
-  "version": "1.0",
-  "title": "MAINTENANCE UPDATE",
-  "subtitle": "Fix Bug🐞/n",
-  "update_url": "https://Instagram.com/cyberpatcher"
+  "showDialog": true,
+  "latestVersionCode": 2,
+  "latestVersionName": "1.1",
+  "title": "UPDATE AVAILABLE",
+  "message": "Get the newest features and improvements.",
+  "UpdateButtonText": "DOWNLOAD",
+  "UpdateButtonUrl": "https://Instagram.com/cyberpatcher"
 }
